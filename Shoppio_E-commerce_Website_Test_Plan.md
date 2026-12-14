@@ -1,7 +1,7 @@
 ## Shoppio E-commerce Website Test Plan
 
 **Application Under Test (AUT):** Shoppio E-commerce Website
-**Base URL:** `https://animesh2579.github.io/shoppio/`
+**Base URL:** `https://adarsh-n2003.github.io/shoppio/`
 
 ### 1. Test Objectives
 
@@ -112,7 +112,7 @@ The testing strategy will involve a combination of manual and automated testing 
 
 ### 4. Test Environment Details
 
-*   **Application Under Test (AUT) URL:** `https://animesh2579.github.io/shoppio/`
+*   **Application Under Test (AUT) URL:** `https://adarsh-n2003.github.io/shoppio/`
 *   **Browsers:**
     *   Google Chrome (latest stable version)
     *   Mozilla Firefox (latest stable version)
@@ -132,7 +132,7 @@ The testing strategy will involve a combination of manual and automated testing 
 
 Testing will commence when all the following conditions are met:
 
-*   The Shoppio e-commerce website is deployed to the designated QA environment (`https://animesh2579.github.io/shoppio/`).
+*   The Shoppio e-commerce website is deployed to the designated QA environment (`https://adarsh-n2003.github.io/shoppio/`).
 *   All features within the defined scope have been developed and integrated.
 *   A stable build is available for testing, free from showstopper bugs.
 *   The test environment is fully set up and accessible to the QA team.

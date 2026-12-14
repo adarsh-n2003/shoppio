@@ -6,7 +6,7 @@ def test_product_browsing():
         browser = p.chromium.launch(headless=True) # Set headless=False to see the browser
         page = browser.new_page()
 
-        base_url = "https://animesh2579.github.io/shoppio/"
+        base_url = "https://adarsh-n2003.github.io/shoppio/"
 
         # Test Case 1: Homepage Loading and Display
         print("Running Test Case 1: Homepage Loading and Display")

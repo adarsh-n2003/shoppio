@@ -1,7 +1,7 @@
 // playwright.config.js (or similar configuration file)
 // module.exports = {
 //   use: {
-//     baseURL: 'https://animesh2579.github.io/shoppio/',
+//     baseURL: 'https://adarsh-n2003.github.io/shoppio/',
 //     browserName: 'chromium', // or 'firefox', 'webkit'
 //     headless: true, // set to false to see the browser UI
 //   },
@@ -10,7 +10,7 @@
 const { test, expect } = require('@playwright/test');
 
 test.describe('Product Browsing Test Scope', () => {
-  const baseURL = 'https://animesh2579.github.io/shoppio/';
+  const baseURL = 'https://adarsh-n2003.github.io/shoppio/';
 
   test('should load the homepage successfully', async ({ page }) => {
     await page.goto(baseURL);

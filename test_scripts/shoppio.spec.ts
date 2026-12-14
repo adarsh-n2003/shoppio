@@ -1,6 +1,6 @@
 import { test, expect, Page } from '@playwright/test';
 
-const BASE_URL = 'https://animesh2579.github.io/shoppio/';
+const BASE_URL = 'https://adarsh-n2003.github.io/shoppio/';
 
 test.describe('Shoppio E-commerce Website Comprehensive Tests', () => {
 
