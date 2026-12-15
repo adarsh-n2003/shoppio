@@ -136,8 +136,10 @@ const App = {
             
             // FAQ accordion
             if (e.target.closest('.faq-question')) {
+                const faqQuestion = e.target.closest('.faq-question');
                 const faqItem = e.target.closest('.faq-item');
                 faqItem.classList.toggle('active');
+                faqQuestion.setAttribute('aria-expanded', faqItem.classList.contains('active'));
             }
         });
     },
