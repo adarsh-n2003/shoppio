@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Returns Policy - Shoppio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>Shoppio</span>
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="products.html" class="nav-link">Products</a>
+                    <a href="categories.html" class="nav-link">Categories</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="cart.html" class="cart-icon" id="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </a>
+                    
+                    <div class="user-menu" id="user-menu">
+                        <button class="user-btn" id="user-btn">
+                            <i class="fas fa-user"></i>
+                        </button>
+                        <div class="user-dropdown" id="user-dropdown">
+                            <div class="logged-out-menu">
+                                <a href="login.html">Sign In</a>
+                                <a href="register.html">Sign Up</a>
+                            </div>
+                            <div class="logged-in-menu" style="display: none;">
+                                <span class="user-name" id="user-name-display"></span>
+                                <a href="profile.html">My Profile</a>
+                                <a href="orders.html">My Orders</a>
+                                <a href="wishlist.html">Wishlist</a>
+                                <button id="logout-btn">Sign Out</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="mobile-menu-btn" id="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Returns Policy</span>
+        </div>
+    </div>
+
+    <!-- Returns Hero Header -->
+    <section class="returns-hero">
+        <div class="container">
+            <h1 class="returns-title">Returns Policy & Eligibility</h1>
+            <p class="returns-subtitle">Easy, transparent returns. Check your order's return eligibility instantly below.</p>
+        </div>
+    </section>
+
+    <!-- Main Returns Content -->
+    <main class="returns-page">
+        <div class="container">
+            <!-- Interactive Checker Card -->
+            <div class="checker-section">
+                <div class="checker-card">
+                    <div class="checker-card-header">
+                        <i class="fas fa-undo-alt"></i>
+                        <h2>Check Return Eligibility</h2>
+                        <p>Enter your order details to check if your item qualifies for a return or exchange.</p>
+                    </div>
+
+                    <form id="returns-checker-form" class="checker-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="order-id-input">Order ID <span class="required">*</span></label>
+                                <input type="text" id="order-id-input" class="form-control" placeholder="e.g. SHP250112345" required>
+                                <small class="form-hint">Format: SHP followed by 9 digits</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="days-input">Days Since Delivery <span class="required">*</span></label>
+                                <input type="number" id="days-input" class="form-control" placeholder="e.g. 5" min="0" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category-select">Item Category <span class="required">*</span></label>
+                            <select id="category-select" class="form-control" required>
+                                <option value="" disabled selected>Select category...</option>
+                                <option value="Electronics">Electronics (7-day window)</option>
+                                <option value="Clothing">Clothing (14-day window)</option>
+                                <option value="Accessories">Accessories (14-day window)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="innerwear-checkbox">
+                                <span>Item is opened innerwear or swimwear</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="final-sale-checkbox">
+                                <span>Item was purchased on Final Sale / Clearance</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" id="check-eligibility-btn" class="btn btn-primary btn-block">
+                            <i class="fas fa-search"></i> Check Eligibility
+                        </button>
+                    </form>
+
+                    <!-- Result Card Container -->
+                    <div id="returns-result" class="returns-result" style="display: none;">
+                        <div class="result-header">
+                            <i id="result-icon" class="fas fa-check-circle"></i>
+                            <h3 id="result-title">Eligibility Result</h3>
+                            <span id="result-badge" class="result-badge">Status</span>
+                        </div>
+                        <p id="result-message" class="result-message"></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Guidelines & Policy Information -->
+            <section class="policy-info-section">
+                <h2 class="section-title">Return Policy Highlights</h2>
+                <div class="policy-cards-grid">
+                    <div class="policy-card">
+                        <div class="policy-icon"><i class="fas fa-laptop"></i></div>
+                        <h3>Electronics</h3>
+                        <p>7 Days Window</p>
+                        <p class="policy-desc">Must be in original box with all accessories, serial numbers intact, and factory tags.</p>
+                    </div>
+                    <div class="policy-card">
+                        <div class="policy-icon"><i class="fas fa-tshirt"></i></div>
+                        <h3>Clothing & Apparel</h3>
+                        <p>14 Days Window</p>
+                        <p class="policy-desc">Unworn, unwashed, with original brand tags attached. Hygiene seal must be intact.</p>
+                    </div>
+                    <div class="policy-card">
+                        <div class="policy-icon"><i class="fas fa-gem"></i></div>
+                        <h3>Accessories</h3>
+                        <p>14 Days Window</p>
+                        <p class="policy-desc">Includes watches, bags, and jewelry in original protective packaging.</p>
+                    </div>
+                    <div class="policy-card">
+                        <div class="policy-icon"><i class="fas fa-ban"></i></div>
+                        <h3>Non-Returnable</h3>
+                        <p>Exclusions</p>
+                        <p class="policy-desc">Opened innerwear, perishable items, gift cards, and items marked Final Sale.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>About Shoppio</h3>
+                    <p>Your one-stop destination for all your shopping needs. Quality products, great prices, and excellent service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shipping.html">Shipping Info</a></li>
+                        <li><a href="returns.html">Returns Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="products.html?category=electronics">Electronics</a></li>
+                        <li><a href="products.html?category=fashion">Fashion</a></li>
+                        <li><a href="products.html?category=home">Home & Living</a></li>
+                        <li><a href="products.html?category=sports">Sports</a></li>
+                        <li><a href="products.html?category=beauty">Beauty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Shopping Street, NY 10001</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@shoppio.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shoppio. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-amex"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <span id="toast-message"></span>
+    </div>
+
+    <!-- Core Scripts -->
+    <script src="src/js/config/constants.js"></script>
+    <script src="src/js/data/products.js"></script>
+    <script src="src/js/utils/helpers.js"></script>
+    <script src="src/js/utils/returns-helper.js"></script>
+    <script src="src/js/services/product.service.js"></script>
+    <script src="src/js/services/auth.service.js"></script>
+    <script src="src/js/services/cart.service.js"></script>
+    <script src="src/js/services/order.service.js"></script>
+    <script src="src/js/app.js"></script>
+    <script src="src/js/pages/returns.page.js"></script>
+</body>
+</html>

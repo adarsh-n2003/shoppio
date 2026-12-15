@@ -3247,4 +3247,295 @@ input, select, textarea {
     }
 }
 
+/* ==========================================================================
+   Returns Policy & Checker Page Styles
+   ========================================================================== */
+
+.returns-hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #1e40af 100%);
+    color: var(--white);
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.returns-hero .returns-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.returns-hero .returns-subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.returns-page {
+    padding: 3rem 0;
+    background-color: var(--gray-100);
+}
+
+.checker-section {
+    max-width: 680px;
+    margin: 0 auto 3rem auto;
+}
+
+.checker-card {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: 2.25rem;
+    border: 1px solid var(--gray-200);
+}
+
+.checker-card-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.checker-card-header i {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+}
+
+.checker-card-header h2 {
+    font-size: 1.5rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.checker-card-header p {
+    color: var(--gray-600);
+    font-size: 0.95rem;
+}
+
+.checker-form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.checker-form .form-group {
+    margin-bottom: 1.25rem;
+}
+
+.checker-form label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.35rem;
+    color: var(--gray-800);
+}
+
+.checker-form label .required {
+    color: var(--danger-color);
+}
+
+.checker-form .form-control {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--gray-300);
+    border-radius: var(--border-radius-md);
+    font-size: 0.95rem;
+    transition: var(--transition-fast);
+}
+
+.checker-form .form-control:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.checker-form .form-hint {
+    font-size: 0.8rem;
+    color: var(--gray-500);
+    margin-top: 0.25rem;
+    display: block;
+}
+
+.checker-form .checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    background: var(--gray-50);
+    padding: 1rem;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--gray-200);
+}
+
+.checker-form .checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 400;
+    font-size: 0.9rem;
+    color: var(--gray-700);
+    cursor: pointer;
+    margin-bottom: 0;
+}
+
+.checker-form .checkbox-label input[type="checkbox"] {
+    width: 1.1rem;
+    height: 1.1rem;
+    accent-color: var(--primary-color);
+    cursor: pointer;
+}
+
+.returns-result {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border-radius: var(--border-radius-md);
+    border: 1px solid transparent;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.returns-result.eligible {
+    background-color: #f0fdf4;
+    border-color: #bbf7d0;
+}
+
+.returns-result.ineligible {
+    background-color: #fef2f2;
+    border-color: #fecaca;
+}
+
+.returns-result .result-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.returns-result.eligible .result-header i {
+    font-size: 1.5rem;
+    color: #16a34a;
+}
+
+.returns-result.ineligible .result-header i {
+    font-size: 1.5rem;
+    color: #dc2626;
+}
+
+.returns-result .result-header h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.returns-result.eligible .result-header h3 {
+    color: #15803d;
+}
+
+.returns-result.ineligible .result-header h3 {
+    color: #b91c1c;
+}
+
+.returns-result .result-badge {
+    margin-left: auto;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.25rem 0.65rem;
+    border-radius: 9999px;
+}
+
+.returns-result .badge-eligible {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.returns-result .badge-ineligible {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.returns-result .result-message {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.returns-result.eligible .result-message {
+    color: #166534;
+}
+
+.returns-result.ineligible .result-message {
+    color: #991b1b;
+}
+
+.policy-info-section {
+    margin-top: 3rem;
+}
+
+.policy-info-section .section-title {
+    text-align: center;
+    font-size: 1.75rem;
+    color: var(--gray-900);
+    margin-bottom: 2rem;
+}
+
+.policy-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+}
+
+.policy-card {
+    background: var(--white);
+    padding: 1.75rem;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--gray-200);
+    text-align: center;
+    transition: var(--transition-fast);
+}
+
+.policy-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.policy-card .policy-icon {
+    width: 3.25rem;
+    height: 3.25rem;
+    border-radius: 50%;
+    background-color: var(--primary-light);
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    margin: 0 auto 1rem auto;
+}
+
+.policy-card h3 {
+    font-size: 1.1rem;
+    color: var(--gray-900);
+    margin-bottom: 0.35rem;
+}
+
+.policy-card p {
+    font-size: 0.85rem;
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+}
+
+.policy-card .policy-desc {
+    color: var(--gray-600);
+    font-weight: 400;
+    line-height: 1.45;
+}
+
+@media (max-width: 640px) {
+    .checker-form .form-row {
+        grid-template-columns: 1fr;
+    }
+    .checker-card {
+        padding: 1.5rem;
+    }
+}
+
+
 
