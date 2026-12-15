@@ -3247,4 +3247,216 @@ input, select, textarea {
     }
 }
 
+/* ==========================================================================
+   Shipping Page Styles
+   ========================================================================== */
+.shipping-page {
+    padding: 3rem 0;
+    background: var(--gray-50);
+}
+
+.shipping-page .shipping-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.shipping-page .shipping-header h1 {
+    font-size: 2.25rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.shipping-page .shipping-header p {
+    font-size: 1.1rem;
+    color: var(--gray-600);
+}
+
+.shipping-page .estimator-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 2.5rem;
+}
+
+.shipping-page .estimator-card h2 {
+    font-size: 1.5rem;
+    color: var(--gray-900);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.shipping-page .estimator-card h2 i {
+    color: var(--primary-color);
+}
+
+.shipping-page .form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.shipping-page .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.shipping-page .form-group label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--gray-700);
+}
+
+.shipping-page .form-group input,
+.shipping-page .form-group select {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--gray-300);
+    border-radius: var(--radius);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.shipping-page .form-group input:focus,
+.shipping-page .form-group select:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.shipping-page .error-text {
+    color: var(--danger-color);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.shipping-page .result-box {
+    background: var(--gray-100);
+    border-left: 4px solid var(--primary-color);
+    border-radius: var(--radius);
+    padding: 1.25rem 1.5rem;
+}
+
+.shipping-page .result-box h3 {
+    font-size: 1.1rem;
+    color: var(--gray-900);
+    margin-bottom: 0.75rem;
+}
+
+.shipping-page .result-details p {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    color: var(--gray-700);
+}
+
+.shipping-page .result-details p:last-child {
+    margin-bottom: 0;
+}
+
+.shipping-page .tiers-section {
+    margin-bottom: 2.5rem;
+}
+
+.shipping-page .tiers-section h2 {
+    font-size: 1.75rem;
+    color: var(--gray-900);
+    margin-bottom: 1.5rem;
+}
+
+.shipping-page .tier-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.shipping-page .tier-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--gray-200);
+    transition: var(--transition);
+}
+
+.shipping-page .tier-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.shipping-page .tier-card i {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.shipping-page .tier-card h3 {
+    font-size: 1.25rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.shipping-page .tier-price {
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+}
+
+.shipping-page .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.shipping-page .info-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--gray-200);
+}
+
+.shipping-page .info-card h3 {
+    font-size: 1.25rem;
+    color: var(--gray-900);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.shipping-page .info-card h3 i {
+    color: var(--primary-color);
+}
+
+.shipping-page .info-card ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.shipping-page .info-card li {
+    font-size: 0.95rem;
+    color: var(--gray-700);
+    line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+    .shipping-page {
+        padding: 1.5rem 0;
+    }
+    
+    .shipping-page .shipping-header h1 {
+        font-size: 1.75rem;
+    }
+    
+    .shipping-page .estimator-card {
+        padding: 1.25rem;
+    }
+}
+
 
