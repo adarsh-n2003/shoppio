@@ -20,3 +20,14 @@ jobs:
           done
       - name: Run unit tests
         run: npm test
+
+  html-and-js-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate HTML structure
+        run: |
+          for f in *.html; do
+            grep -qi "<title>" "$f" || { echo "Missing <title> in $f"; exit 1; }
+            grep -qi "</html>" "$f" || { echo "Missing </html> in $f"; exit 1; }
+          done
