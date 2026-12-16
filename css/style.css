@@ -3247,4 +3247,338 @@ input, select, textarea {
     }
 }
 
+/* ==========================================================================
+   Shipping Page & Delivery Estimator Styles
+   ========================================================================== */
+.shipping-content {
+    padding: 3rem 0;
+}
+
+.shipping-section {
+    margin-top: 3.5rem;
+}
+
+.shipping-section .section-title {
+    font-size: 1.5rem;
+    color: var(--gray-900);
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+/* Delivery Estimator Card */
+.estimator-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+    padding: 2rem;
+    border: 1px solid var(--gray-200);
+    margin-bottom: 2rem;
+}
+
+.estimator-header {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 1.75rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.estimator-header i {
+    font-size: 2.25rem;
+    color: var(--primary-color);
+}
+
+.estimator-header h2 {
+    font-size: 1.35rem;
+    color: var(--gray-900);
+    margin-bottom: 0.25rem;
+}
+
+.estimator-header p {
+    color: var(--gray-600);
+    font-size: 0.95rem;
+}
+
+.estimator-form .form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.estimator-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.estimator-form label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--gray-800);
+}
+
+.estimator-form .form-control {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--gray-300);
+    border-radius: var(--radius);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.estimator-form .form-control:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.estimator-form .error-message {
+    color: #ef4444;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+    font-weight: 500;
+}
+
+.estimator-result {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px dashed var(--gray-300);
+}
+
+.result-box {
+    background: var(--gray-100);
+    border-radius: var(--radius);
+    padding: 1.25rem 1.5rem;
+    border-left: 4px solid var(--primary-color);
+}
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+}
+
+.result-label {
+    color: var(--gray-700);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.result-label i {
+    color: var(--primary-color);
+}
+
+.result-value {
+    font-weight: 700;
+    color: var(--gray-900);
+}
+
+.result-note {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+    margin-top: 0.5rem;
+    font-style: italic;
+}
+
+/* Shipping Tiers Grid */
+.shipping-tiers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.tier-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    position: relative;
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.tier-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.tier-card.featured {
+    border-color: var(--primary-color);
+    box-shadow: 0 4px 20px rgba(99, 102, 241, 0.12);
+}
+
+.tier-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 20px;
+    background: var(--gray-100);
+    color: var(--gray-700);
+}
+
+.tier-badge.express {
+    background: rgba(99, 102, 241, 0.1);
+    color: var(--primary-color);
+}
+
+.tier-icon {
+    font-size: 2.25rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.tier-card h3 {
+    font-size: 1.25rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.tier-price {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--gray-900);
+    margin-bottom: 0.25rem;
+}
+
+.tier-price .subtext {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: var(--gray-500);
+}
+
+.tier-fee-note {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+    margin-bottom: 1.25rem;
+}
+
+.tier-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tier-features li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.9rem;
+    color: var(--gray-700);
+    margin-bottom: 0.6rem;
+}
+
+.tier-features li i {
+    color: #10b981;
+    font-size: 0.85rem;
+}
+
+/* Dispatch Timeline Cards */
+.timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.timeline-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    border: 1px solid var(--gray-200);
+}
+
+.timeline-time {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background: var(--gray-100);
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 0.85rem;
+    border-radius: var(--radius);
+    margin-bottom: 0.75rem;
+}
+
+.timeline-card h3 {
+    font-size: 1.15rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.timeline-card p {
+    color: var(--gray-600);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Regional Coverage Cards */
+.coverage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.coverage-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    border: 1px solid var(--gray-200);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.coverage-card:hover {
+    box-shadow: var(--shadow);
+}
+
+.coverage-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.coverage-card h3 {
+    font-size: 1.15rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.coverage-card p {
+    color: var(--gray-600);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.coverage-time {
+    display: inline-block;
+    padding: 0.35rem 0.85rem;
+    background: rgba(99, 102, 241, 0.08);
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 0.85rem;
+    border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+    .estimator-card {
+        padding: 1.5rem;
+    }
+    
+    .estimator-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+}
+
+
 
