@@ -3247,6 +3247,86 @@ input, select, textarea {
     }
 }
 
+/* Shipping Information & Estimator Page Styles */
+.shipping-estimator-section .estimator-card {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.shipping-estimator-section .estimator-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #1a1a1a;
+}
+
+.shipping-estimator-section .estimator-form .form-group {
+    margin-top: 1.25rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.shipping-estimator-section .estimator-form label {
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: #333;
+}
+
+.shipping-estimator-section .estimator-form input,
+.shipping-estimator-section .estimator-form select {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.shipping-estimator-section .estimator-form button {
+    margin-top: 1.5rem;
+    width: 100%;
+}
+
+.shipping-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.shipping-info-grid .info-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 1.75rem;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.shipping-info-grid .info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.shipping-info-grid .card-icon {
+    font-size: 2.2rem;
+    color: #3b82f6;
+    margin-bottom: 1rem;
+}
+
+.shipping-info-grid .info-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    color: #111827;
+}
+
+.shipping-info-grid .info-card p {
+    color: #4b5563;
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+}
+
 /* ==========================================================================
    Shipping Page Styles
    ========================================================================== */
