@@ -3247,4 +3247,299 @@ input, select, textarea {
     }
 }
 
+/* Shipping Info & Estimator Styles */
+.shipping-hero {
+    background: linear-gradient(135deg, var(--gray-100) 0%, #e2e8f0 100%);
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.shipping-hero h1 {
+    font-size: 2.25rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.shipping-hero p {
+    color: var(--gray-600);
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+.estimator-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: 2rem;
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.estimator-card h2 {
+    font-size: 1.35rem;
+    color: var(--gray-900);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.estimator-card h2 i {
+    color: var(--primary-color);
+}
+
+.estimator-form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.estimator-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.estimator-form label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--gray-700);
+}
+
+.estimator-form .required {
+    color: var(--danger-color, #ef4444);
+}
+
+.estimator-form .form-control {
+    padding: 0.65rem 0.85rem;
+    border: 1px solid var(--gray-300);
+    border-radius: var(--radius);
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+}
+
+.estimator-form .form-control:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.estimator-form .form-control.is-invalid {
+    border-color: var(--danger-color, #ef4444);
+}
+
+.estimator-form .error-message {
+    font-size: 0.8rem;
+    color: var(--danger-color, #ef4444);
+    margin-top: 0.25rem;
+}
+
+.estimate-result {
+    margin-top: 1.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--gray-200);
+    background: var(--gray-50, #f8fafc);
+    padding: 1.25rem;
+    border-radius: var(--radius);
+}
+
+.estimate-result .result-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--success-color, #10b981);
+    margin-bottom: 1rem;
+}
+
+.estimate-result .result-header h3 {
+    font-size: 1.1rem;
+    color: var(--gray-900);
+    margin: 0;
+}
+
+.estimate-result .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+}
+
+.estimate-result .result-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.estimate-result .result-label {
+    font-size: 0.8rem;
+    color: var(--gray-500);
+}
+
+.estimate-result .result-value {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--gray-900);
+}
+
+.estimate-result .result-value.highlight {
+    color: var(--primary-color);
+    font-size: 1.1rem;
+}
+
+.shipping-content {
+    padding: 3.5rem 0;
+}
+
+.shipping-content .section-title {
+    font-size: 1.5rem;
+    color: var(--gray-900);
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.shipping-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.tier-card {
+    position: relative;
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tier-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.tier-card.featured {
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-md);
+}
+
+.tier-card .badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.tier-card .tier-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.tier-card h3 {
+    font-size: 1.25rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.tier-card .tier-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.tier-card p {
+    color: var(--gray-600);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.tier-details {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.tier-details li {
+    font-size: 0.875rem;
+    color: var(--gray-700);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.tier-details li i {
+    color: var(--primary-color);
+}
+
+.coverage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.coverage-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    border: 1px solid var(--gray-200);
+    text-align: center;
+}
+
+.coverage-card i {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+}
+
+.coverage-card h3 {
+    font-size: 1.1rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.coverage-card p {
+    font-size: 0.85rem;
+    color: var(--gray-600);
+    margin-bottom: 1rem;
+}
+
+.coverage-card .timeline {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background: var(--gray-100);
+    color: var(--primary-color);
+    border-radius: var(--radius);
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+    .estimator-form .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .shipping-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .coverage-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 
