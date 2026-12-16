@@ -3247,4 +3247,199 @@ input, select, textarea {
     }
 }
 
+/* ==========================================================================
+   Shipping Page Styles
+   ========================================================================== */
+.shipping-page {
+    padding-bottom: 4rem;
+}
+
+.estimator-wrapper {
+    max-width: 720px;
+    margin: 0 auto 3.5rem;
+}
+
+.estimator-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: 2.5rem;
+    border: 1px solid var(--gray-200);
+}
+
+.estimator-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.estimator-header .estimator-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.estimator-header h2 {
+    font-size: 1.75rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.estimator-header p {
+    color: var(--gray-600);
+    font-size: 0.95rem;
+}
+
+.estimator-form .form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.estimator-form label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--gray-700);
+    margin-bottom: 0.5rem;
+}
+
+.estimator-form input,
+.estimator-form select {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--gray-300);
+    border-radius: var(--radius);
+    font-size: 0.95rem;
+    color: var(--gray-900);
+    background-color: var(--white);
+    transition: var(--transition);
+}
+
+.estimator-form input:focus,
+.estimator-form select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.pincode-error {
+    color: #ef4444;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.estimate-result {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px dashed var(--gray-300);
+}
+
+.estimate-result .result-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    background: var(--gray-100);
+    padding: 1.25rem;
+    border-radius: var(--radius);
+    margin-bottom: 1rem;
+}
+
+.result-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.result-label {
+    font-size: 0.85rem;
+    color: var(--gray-600);
+    margin-bottom: 0.35rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.result-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.result-notes {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+    text-align: center;
+    margin: 0;
+}
+
+.shipping-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.75rem;
+}
+
+.info-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--gray-200);
+    transition: var(--transition);
+    text-align: center;
+}
+
+.info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.info-card-icon {
+    width: 56px;
+    height: 56px;
+    background: var(--gray-100);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.25rem;
+    color: var(--primary-color);
+    font-size: 1.5rem;
+}
+
+.info-card h3 {
+    font-size: 1.15rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.info-card .info-highlight {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+}
+
+.info-card p {
+    font-size: 0.9rem;
+    color: var(--gray-600);
+    line-height: 1.5;
+    margin: 0;
+}
+
+@media (max-width: 640px) {
+    .estimator-card {
+        padding: 1.5rem;
+    }
+    .estimate-result .result-box {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}
+
+
 
