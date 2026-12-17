@@ -3247,4 +3247,200 @@ input, select, textarea {
     }
 }
 
+/* ==========================================================================
+   Returns Policy Page
+   ========================================================================== */
+.returns-page .returns-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.returns-page .returns-header h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: var(--gray-900);
+    margin-bottom: 0.75rem;
+}
+
+.returns-page .returns-header p {
+    color: var(--gray-600);
+    font-size: 1.1rem;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.returns-page .returns-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 2rem;
+    align-items: start;
+    margin-bottom: 3rem;
+}
+
+.returns-page .policy-info-card,
+.returns-page .returns-checker-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--gray-200);
+}
+
+.returns-page .policy-info-card h2,
+.returns-page .returns-checker-card h2 {
+    font-size: 1.35rem;
+    color: var(--gray-900);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.returns-page .policy-info-card h2 i,
+.returns-page .returns-checker-card h2 i {
+    color: var(--primary-color);
+}
+
+.returns-page .policy-info-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.returns-page .policy-info-card li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    color: var(--gray-700);
+}
+
+.returns-page .policy-info-card li::before {
+    content: "\f00c";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 0.15rem;
+    color: var(--success-color);
+    font-size: 0.875rem;
+}
+
+.returns-page .form-group {
+    margin-bottom: 1.25rem;
+}
+
+.returns-page .form-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--gray-800);
+    margin-bottom: 0.4rem;
+}
+
+.returns-page .form-group .required {
+    color: var(--danger-color);
+}
+
+.returns-page .form-control {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--gray-300);
+    border-radius: var(--radius);
+    font-size: 0.95rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.returns-page .form-control:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.returns-page .form-control.is-invalid {
+    border-color: var(--danger-color);
+}
+
+.returns-page .inline-error {
+    color: var(--danger-color);
+    font-size: 0.85rem;
+    margin-top: 0.35rem;
+}
+
+.returns-page .checkbox-group {
+    margin-bottom: 1rem;
+}
+
+.returns-page .checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.925rem;
+    color: var(--gray-800);
+}
+
+.returns-page .checkbox-label input[type="checkbox"] {
+    width: 1.1rem;
+    height: 1.1rem;
+    accent-color: var(--primary-color);
+    cursor: pointer;
+}
+
+.returns-page .checker-result-container {
+    margin-top: 1.5rem;
+}
+
+.returns-page .result-alert {
+    padding: 1.25rem;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    font-size: 0.95rem;
+}
+
+.returns-page .result-alert i {
+    font-size: 1.4rem;
+    margin-top: 0.1rem;
+}
+
+.returns-page .result-alert strong {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-size: 1rem;
+}
+
+.returns-page .result-alert p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.returns-page .result-success {
+    background-color: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+}
+
+.returns-page .result-success i {
+    color: #16a34a;
+}
+
+.returns-page .result-danger {
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+}
+
+.returns-page .result-danger i {
+    color: #dc2626;
+}
+
+@media (max-width: 992px) {
+    .returns-page .returns-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 
