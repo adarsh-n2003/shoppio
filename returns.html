@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Returns Policy & Eligibility Checker - Shoppio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-shopping-bag"></i>
+                <span>Shoppio</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html">About Us</a>
+                <a href="faq.html">FAQ</a>
+                <a href="returns.html" class="active">Returns</a>
+            </nav>
+            <div class="header-actions">
+                <a href="cart.html" id="cart-icon" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count" class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-container">
+        <div class="container">
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li><span class="divider">/</span></li>
+                <li class="active">Returns Policy</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container page-content">
+        <section class="returns-header text-center">
+            <h1>Returns Policy & Eligibility Checker</h1>
+            <p class="lead">Check if your order items are eligible for return and learn about our hassle-free return policy.</p>
+        </section>
+
+        <!-- Policy Overview -->
+        <section class="policy-overview-grid">
+            <div class="policy-card">
+                <i class="fas fa-laptop icon"></i>
+                <h3>Electronics Policy</h3>
+                <p>Electronics can be returned within <strong>7 days</strong> of delivery provided original packaging, tags, and accessories are intact.</p>
+            </div>
+            <div class="policy-card">
+                <i class="fas fa-tshirt icon"></i>
+                <h3>Clothing & Apparel</h3>
+                <p>Clothing items are eligible for return within <strong>14 days</strong> of delivery. Items must be unworn with tags attached.</p>
+            </div>
+            <div class="policy-card">
+                <i class="fas fa-gem icon"></i>
+                <h3>Accessories</h3>
+                <p>Fashion & lifestyle accessories can be returned within <strong>14 days</strong>. Items must be in original condition.</p>
+            </div>
+            <div class="policy-card warning">
+                <i class="fas fa-ban icon"></i>
+                <h3>Non-Returnable Items</h3>
+                <p>Opened innerwear, swimwear, and items purchased during <strong>Final Sale</strong> events are non-returnable due to hygiene and clearance terms.</p>
+            </div>
+        </section>
+
+        <!-- Eligibility Checker Form -->
+        <section class="returns-checker-section">
+            <div class="card returns-checker-card">
+                <h2><i class="fas fa-clipboard-check"></i> Check Return Eligibility</h2>
+                <form id="returns-checker-form" novalidate>
+                    <div class="form-group">
+                        <label for="order-id">Order ID <span class="required">*</span></label>
+                        <input type="text" id="order-id" class="form-control" placeholder="e.g. SHP240912345" required>
+                        <small id="order-id-error" class="error-text" style="display: none;"></small>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group col">
+                            <label for="days-since-delivery">Days Since Delivery <span class="required">*</span></label>
+                            <input type="number" id="days-since-delivery" class="form-control" min="0" placeholder="e.g. 5" required>
+                            <small id="days-error" class="error-text" style="display: none;"></small>
+                        </div>
+                        <div class="form-group col">
+                            <label for="item-category">Item Category <span class="required">*</span></label>
+                            <select id="item-category" class="form-control" required>
+                                <option value="Electronics">Electronics (7 days)</option>
+                                <option value="Clothing">Clothing (14 days)</option>
+                                <option value="Accessories">Accessories (14 days)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="opened-innerwear">
+                            <span>Item is opened innerwear or swimwear</span>
+                        </label>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="final-sale">
+                            <span>Item was purchased under Final Sale / Clearance</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" id="check-eligibility-btn" class="btn btn-primary btn-block">
+                        <i class="fas fa-search"></i> Check Eligibility
+                    </button>
+                </form>
+
+                <!-- Result Card -->
+                <div id="eligibility-result" class="result-card" style="display: none;">
+                    <div class="result-header">
+                        <h3 id="result-title">Eligibility Result</h3>
+                        <span id="result-badge" class="badge"></span>
+                    </div>
+                    <p id="result-reason" class="result-reason"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Shoppio</h3>
+                <p>Your one-stop destination for quality products and seamless shopping experiences.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="returns.html">Returns Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Shoppio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="src/js/utils/returns-helper.js"></script>
+    <script src="src/js/pages/returns.page.js"></script>
+    <script src="src/js/app.js"></script>
+</body>
+</html>
