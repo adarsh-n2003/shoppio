@@ -3247,4 +3247,348 @@ input, select, textarea {
     }
 }
 
+/* ==========================================================================
+   Shipping Page & Delivery Estimator Styles
+   ========================================================================== */
+
+.shipping-page .shipping-hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark, #1e40af) 100%);
+}
+
+.shipping-page .estimator-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: 2rem;
+    border: 1px solid var(--gray-200);
+}
+
+.shipping-page .estimator-header {
+    margin-bottom: 1.5rem;
+}
+
+.shipping-page .estimator-header h2 {
+    font-size: 1.5rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.shipping-page .estimator-header h2 i {
+    color: var(--primary-color);
+}
+
+.shipping-page .estimator-header p {
+    color: var(--gray-600);
+}
+
+.shipping-page .form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.shipping-page .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.shipping-page .form-group label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--gray-700);
+}
+
+.shipping-page .form-group .required {
+    color: var(--danger-color, #ef4444);
+}
+
+.shipping-page .input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.shipping-page .input-with-icon .input-icon {
+    position: absolute;
+    left: 1rem;
+    color: var(--gray-400);
+    pointer-events: none;
+}
+
+.shipping-page .input-with-icon .form-input {
+    padding-left: 2.75rem;
+}
+
+.shipping-page .pincode-error {
+    color: var(--danger-color, #ef4444);
+    font-size: 0.85rem;
+    margin-top: 0.35rem;
+    font-weight: 500;
+}
+
+.shipping-page .form-actions {
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.shipping-page .estimator-result {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px dashed var(--gray-300);
+}
+
+.shipping-page .result-card {
+    background: var(--gray-50);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    padding: 1.25rem 1.5rem;
+}
+
+.shipping-page .result-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.shipping-page .result-header .success-icon {
+    font-size: 1.75rem;
+    color: var(--success-color, #10b981);
+}
+
+.shipping-page .result-header h3 {
+    font-size: 1.15rem;
+    margin: 0;
+    color: var(--gray-900);
+}
+
+.shipping-page .delivery-status-badge {
+    display: inline-block;
+    background: #d1fae5;
+    color: #065f46;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.15rem 0.6rem;
+    border-radius: 9999px;
+    margin-top: 0.25rem;
+}
+
+.shipping-page .result-body {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.shipping-page .result-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.shipping-page .result-label {
+    font-size: 0.85rem;
+    color: var(--gray-600);
+}
+
+.shipping-page .result-value {
+    font-size: 1.1rem;
+    color: var(--gray-900);
+}
+
+.shipping-page .result-value.highlight {
+    color: var(--primary-color);
+}
+
+/* Shipping Tiers Grid */
+.shipping-page .tiers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.shipping-page .tier-card {
+    position: relative;
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-lg);
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.shipping-page .tier-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.shipping-page .tier-card.featured {
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-sm);
+}
+
+.shipping-page .featured-badge {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background: var(--primary-color);
+    color: var(--white);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    text-transform: uppercase;
+}
+
+.shipping-page .tier-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--gray-100);
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin: 0 auto 1.25rem;
+}
+
+.shipping-page .tier-card.featured .tier-icon {
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+.shipping-page .tier-card h3 {
+    font-size: 1.25rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.shipping-page .tier-price {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0.25rem;
+}
+
+.shipping-page .tier-subtext {
+    font-size: 0.85rem;
+    color: var(--gray-500);
+    display: block;
+    margin-bottom: 1.25rem;
+}
+
+.shipping-page .tier-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.shipping-page .tier-features li {
+    font-size: 0.9rem;
+    color: var(--gray-700);
+    padding: 0.4rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.shipping-page .tier-features li i {
+    color: var(--success-color, #10b981);
+    font-size: 0.85rem;
+}
+
+/* Timeline Process */
+.shipping-page .timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.shipping-page .timeline-step {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    border: 1px solid var(--gray-200);
+    text-align: center;
+}
+
+.shipping-page .step-number {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+}
+
+.shipping-page .timeline-step h4 {
+    font-size: 1rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.shipping-page .timeline-step p {
+    font-size: 0.85rem;
+    color: var(--gray-600);
+    margin: 0;
+}
+
+/* Regional Coverage */
+.shipping-page .coverage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.shipping-page .coverage-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--gray-200);
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.shipping-page .coverage-icon {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.shipping-page .coverage-card h3 {
+    font-size: 1.1rem;
+    color: var(--gray-900);
+    margin-bottom: 0.5rem;
+}
+
+.shipping-page .coverage-card p {
+    font-size: 0.85rem;
+    color: var(--gray-600);
+    margin-bottom: 1rem;
+}
+
+.shipping-page .coverage-time {
+    display: inline-block;
+    background: var(--gray-100);
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: var(--radius);
+}
+
+
 
