@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping Information & Delivery Estimator - Shoppio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>Shoppio</span>
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="products.html" class="nav-link">Products</a>
+                    <a href="categories.html" class="nav-link">Categories</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="cart.html" class="cart-icon" id="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </a>
+                    
+                    <div class="user-menu" id="user-menu">
+                        <button class="user-btn" id="user-btn">
+                            <i class="fas fa-user"></i>
+                        </button>
+                        <div class="user-dropdown" id="user-dropdown">
+                            <div class="logged-out-menu">
+                                <a href="login.html">Sign In</a>
+                                <a href="register.html">Sign Up</a>
+                            </div>
+                            <div class="logged-in-menu" style="display: none;">
+                                <span class="user-name" id="user-name-display"></span>
+                                <a href="profile.html">My Profile</a>
+                                <a href="orders.html">My Orders</a>
+                                <a href="wishlist.html">Wishlist</a>
+                                <button id="logout-btn">Sign Out</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="mobile-menu-btn" id="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Shipping Info</span>
+        </div>
+    </div>
+
+    <!-- Shipping Hero -->
+    <section class="shipping-hero">
+        <div class="container">
+            <h1>Shipping Information & Delivery Estimator</h1>
+            <p>Fast, transparent, and reliable delivery across India</p>
+        </div>
+    </section>
+
+    <!-- Main Shipping Section -->
+    <section class="shipping-content">
+        <div class="container">
+            
+            <!-- Delivery Estimator Widget -->
+            <div class="estimator-card" id="delivery-estimator-widget">
+                <div class="estimator-header">
+                    <i class="fas fa-truck-fast"></i>
+                    <h2>Estimate Delivery & Shipping Cost</h2>
+                </div>
+                <p class="estimator-desc">Enter your 6-digit Indian pincode and select shipping speed to calculate estimated delivery date and fee.</p>
+
+                <form id="estimator-form" class="estimator-form" novalidate>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="pincode-input">Enter Pincode</label>
+                            <input type="text" id="pincode-input" class="form-control" placeholder="e.g. 560001" maxlength="6" autocomplete="off" />
+                            <span id="pincode-error" class="pincode-error" style="display: none;"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="order-amount-input">Order Amount (₹)</label>
+                            <input type="number" id="order-amount-input" class="form-control" value="1200" min="0" placeholder="e.g. 1200" />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="shipping-speed-select">Shipping Speed</label>
+                            <select id="shipping-speed-select" class="form-control">
+                                <option value="standard">Standard Shipping (3-5 Days)</option>
+                                <option value="express">Express Shipping (1-2 Days)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="calculate-btn" class="btn btn-primary">
+                        <i class="fas fa-calculator"></i> Calculate Estimate
+                    </button>
+                </form>
+
+                <div id="estimator-result" class="estimator-result" style="display: none;">
+                    <div class="result-box">
+                        <div class="result-item">
+                            <span class="result-label"><i class="fas fa-calendar-check"></i> Estimated Delivery Date:</span>
+                            <span class="result-value" id="res-delivery-date">-</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label"><i class="fas fa-tag"></i> Shipping Fee:</span>
+                            <span class="result-value" id="res-shipping-fee">-</span>
+                        </div>
+                        <div class="result-note" id="res-shipping-note"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shipping Tiers Section -->
+            <div class="shipping-section">
+                <h2 class="section-title"><i class="fas fa-box"></i> Shipping Options & Tiers</h2>
+                <div class="tiers-grid">
+                    <div class="tier-card">
+                        <div class="tier-badge">Popular</div>
+                        <div class="tier-icon"><i class="fas fa-truck"></i></div>
+                        <h3>Standard Delivery</h3>
+                        <div class="tier-price">FREE <span class="tier-subtext">on orders over ₹999</span></div>
+                        <p class="tier-fee-detail">₹99 for orders under ₹999</p>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> Estimated 3–5 Business Days</li>
+                            <li><i class="fas fa-check"></i> Full tracking via SMS & Email</li>
+                            <li><i class="fas fa-check"></i> Pan-India Coverage</li>
+                        </ul>
+                    </div>
+
+                    <div class="tier-card express">
+                        <div class="tier-badge express-badge">Fastest</div>
+                        <div class="tier-icon"><i class="fas fa-bolt"></i></div>
+                        <h3>Express Delivery</h3>
+                        <div class="tier-price">₹199 <span class="tier-subtext">flat rate</span></div>
+                        <p class="tier-fee-detail">Fixed fee for all order amounts</p>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> Estimated 1–2 Business Days</li>
+                            <li><i class="fas fa-check"></i> Priority Warehouse Processing</li>
+                            <li><i class="fas fa-check"></i> Available in major metro cities</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dispatch Timelines Section -->
+            <div class="shipping-section">
+                <h2 class="section-title"><i class="fas fa-clock"></i> Dispatch & Processing Timelines</h2>
+                <div class="timeline-grid">
+                    <div class="timeline-card">
+                        <i class="fas fa-warehouse"></i>
+                        <h3>Same-Day Dispatch</h3>
+                        <p>Orders placed before <strong>2:00 PM IST</strong> Monday to Saturday are dispatched from our warehouse on the same day.</p>
+                    </div>
+                    <div class="timeline-card">
+                        <i class="fas fa-box-open"></i>
+                        <h3>Order Processing</h3>
+                        <p>Orders placed after 2:00 PM IST or on Sundays/Public Holidays will be processed on the next business day.</p>
+                    </div>
+                    <div class="timeline-card">
+                        <i class="fas fa-route"></i>
+                        <h3>Real-Time Tracking</h3>
+                        <p>Receive live tracking updates via WhatsApp, SMS, and Email as soon as your order leaves our hub.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Regional Coverage Cards -->
+            <div class="shipping-section">
+                <h2 class="section-title"><i class="fas fa-map-marked-alt"></i> Regional Coverage & Timelines</h2>
+                <div class="coverage-grid">
+                    <div class="coverage-card">
+                        <div class="coverage-header">
+                            <i class="fas fa-city"></i>
+                            <h3>Metro Cities</h3>
+                        </div>
+                        <p class="coverage-cities">Delhi NCR, Mumbai, Bengaluru, Chennai, Kolkata, Hyderabad, Pune, Ahmedabad</p>
+                        <span class="coverage-time">1 - 2 Business Days</span>
+                    </div>
+
+                    <div class="coverage-card">
+                        <div class="coverage-header">
+                            <i class="fas fa-building"></i>
+                            <h3>Tier 1 & 2 Cities</h3>
+                        </div>
+                        <p class="coverage-cities">Jaipur, Chandigarh, Lucknow, Kochi, Indore, Surat, Coimbatore, Nagpur & more</p>
+                        <span class="coverage-time">2 - 4 Business Days</span>
+                    </div>
+
+                    <div class="coverage-card">
+                        <div class="coverage-header">
+                            <i class="fas fa-globe-asia"></i>
+                            <h3>Rest of India</h3>
+                        </div>
+                        <p class="coverage-cities">All other state capitals, regional towns, and rural pin codes across India</p>
+                        <span class="coverage-time">4 - 7 Business Days</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>About Shoppio</h3>
+                    <p>Your one-stop destination for all your shopping needs. Quality products, great prices, and excellent service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shipping.html">Shipping Info</a></li>
+                        <li><a href="returns.html">Returns Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="products.html?category=electronics">Electronics</a></li>
+                        <li><a href="products.html?category=fashion">Fashion</a></li>
+                        <li><a href="products.html?category=home">Home & Living</a></li>
+                        <li><a href="products.html?category=sports">Sports</a></li>
+                        <li><a href="products.html?category=beauty">Beauty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Shopping Street, NY 10001</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@shoppio.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shoppio. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-amex"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <span id="toast-message"></span>
+    </div>
+
+    <!-- Core Scripts -->
+    <script src="src/js/config/constants.js"></script>
+    <script src="src/js/data/products.js"></script>
+    <script src="src/js/utils/helpers.js"></script>
+    <script src="src/js/services/product.service.js"></script>
+    <script src="src/js/services/auth.service.js"></script>
+    <script src="src/js/services/cart.service.js"></script>
+    <script src="src/js/services/order.service.js"></script>
+    <script src="src/js/app.js"></script>
+    <script src="src/js/pages/shipping.page.js"></script>
+</body>
+</html>
