@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deals & Promo Code Center - Shoppio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>Shoppio</span>
+                </a>
+                
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="products.html" class="nav-link">Products</a>
+                    <a href="categories.html" class="nav-link">Categories</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="cart.html" class="cart-icon" id="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </a>
+                    
+                    <div class="user-menu" id="user-menu">
+                        <button class="user-btn" id="user-btn">
+                            <i class="fas fa-user"></i>
+                        </button>
+                        <div class="user-dropdown" id="user-dropdown">
+                            <div class="logged-out-menu">
+                                <a href="login.html">Sign In</a>
+                                <a href="register.html">Sign Up</a>
+                            </div>
+                            <div class="logged-in-menu" style="display: none;">
+                                <span class="user-name" id="user-name-display"></span>
+                                <a href="profile.html">My Profile</a>
+                                <a href="orders.html">My Orders</a>
+                                <a href="wishlist.html">Wishlist</a>
+                                <button id="logout-btn">Sign Out</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="mobile-menu-btn" id="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Deals & Promo Code Center</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <span>Deals & Coupons</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coupons Main Section -->
+    <section class="coupons-section">
+        <div class="container">
+            <div class="coupons-intro">
+                <h2>Active Promo Offers & Discounts</h2>
+                <p>Browse active Shoppio discount codes or test your cart subtotal using our interactive coupon calculator below.</p>
+            </div>
+
+            <!-- Category Filter Buttons -->
+            <div class="coupon-filter-bar">
+                <button class="btn coupon-filter-btn active" data-filter="All">All Offers</button>
+                <button class="btn coupon-filter-btn" data-filter="Electronics">Electronics</button>
+                <button class="btn coupon-filter-btn" data-filter="Fashion">Fashion</button>
+                <button class="btn coupon-filter-btn" data-filter="Sitewide">Sitewide</button>
+            </div>
+
+            <!-- Offers Grid -->
+            <div class="coupons-grid">
+                <!-- SAVE10 Card -->
+                <div class="coupon-card" data-category="Sitewide">
+                    <div class="coupon-card-header">
+                        <span class="badge badge-success">Active</span>
+                        <span class="coupon-category-tag"><i class="fas fa-globe"></i> Sitewide</span>
+                    </div>
+                    <div class="coupon-card-body">
+                        <h3>10% Off Sitewide</h3>
+                        <div class="coupon-code-badge">SAVE10</div>
+                        <p class="coupon-desc">Get 10% instant discount up to ₹500 on all orders of ₹999 or more.</p>
+                        <ul class="coupon-rules">
+                            <li><i class="fas fa-check"></i> Min Order: ₹999</li>
+                            <li><i class="fas fa-check"></i> Max Discount: ₹500</li>
+                            <li><i class="fas fa-check"></i> Applicable: All Products</li>
+                        </ul>
+                    </div>
+                    <div class="coupon-card-footer">
+                        <button class="btn btn-outline try-code-btn" data-code="SAVE10" data-category="All">
+                            <i class="fas fa-magic"></i> Try Code
+                        </button>
+                    </div>
+                </div>
+
+                <!-- ELEC500 Card -->
+                <div class="coupon-card" data-category="Electronics">
+                    <div class="coupon-card-header">
+                        <span class="badge badge-success">Active</span>
+                        <span class="coupon-category-tag"><i class="fas fa-plug"></i> Electronics</span>
+                    </div>
+                    <div class="coupon-card-body">
+                        <h3>₹500 Off Electronics</h3>
+                        <div class="coupon-code-badge">ELEC500</div>
+                        <p class="coupon-desc">Flat ₹500 discount on flagship smartphones, laptops & gadgets.</p>
+                        <ul class="coupon-rules">
+                            <li><i class="fas fa-check"></i> Min Order: ₹2,999</li>
+                            <li><i class="fas fa-check"></i> Flat Discount: ₹500</li>
+                            <li><i class="fas fa-check"></i> Applicable: Electronics Only</li>
+                        </ul>
+                    </div>
+                    <div class="coupon-card-footer">
+                        <button class="btn btn-outline try-code-btn" data-code="ELEC500" data-category="Electronics">
+                            <i class="fas fa-magic"></i> Try Code
+                        </button>
+                    </div>
+                </div>
+
+                <!-- FREESHIP Card -->
+                <div class="coupon-card" data-category="Sitewide">
+                    <div class="coupon-card-header">
+                        <span class="badge badge-success">Active</span>
+                        <span class="coupon-category-tag"><i class="fas fa-truck"></i> Sitewide</span>
+                    </div>
+                    <div class="coupon-card-body">
+                        <h3>Free Shipping Waiver</h3>
+                        <div class="coupon-code-badge">FREESHIP</div>
+                        <p class="coupon-desc">Waive ₹99 standard shipping fee on cart subtotals of ₹499 and above.</p>
+                        <ul class="coupon-rules">
+                            <li><i class="fas fa-check"></i> Min Order: ₹499</li>
+                            <li><i class="fas fa-check"></i> Waiver: ₹99 Shipping Fee</li>
+                            <li><i class="fas fa-check"></i> Applicable: All Orders</li>
+                        </ul>
+                    </div>
+                    <div class="coupon-card-footer">
+                        <button class="btn btn-outline try-code-btn" data-code="FREESHIP" data-category="All">
+                            <i class="fas fa-magic"></i> Try Code
+                        </button>
+                    </div>
+                </div>
+
+                <!-- OLDFEST20 Card (Expired) -->
+                <div class="coupon-card expired" data-category="Sitewide">
+                    <div class="coupon-card-header">
+                        <span class="badge badge-secondary">Expired</span>
+                        <span class="coupon-category-tag"><i class="fas fa-history"></i> Festive</span>
+                    </div>
+                    <div class="coupon-card-body">
+                        <h3>20% Festive Savings</h3>
+                        <div class="coupon-code-badge expired-badge">OLDFEST20</div>
+                        <p class="coupon-desc">Expired festive discount code used for system validation testing.</p>
+                        <ul class="coupon-rules">
+                            <li><i class="fas fa-times"></i> Status: Expired</li>
+                            <li><i class="fas fa-info-circle"></i> Min Order: ₹500</li>
+                            <li><i class="fas fa-info-circle"></i> Discount: 20%</li>
+                        </ul>
+                    </div>
+                    <div class="coupon-card-footer">
+                        <button class="btn btn-outline try-code-btn" data-code="OLDFEST20" data-category="All">
+                            <i class="fas fa-vial"></i> Test Expired
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Calculator Section -->
+            <div class="coupon-calculator-wrapper" id="coupon-calculator-section">
+                <div class="calculator-card">
+                    <div class="calculator-header">
+                        <i class="fas fa-calculator"></i>
+                        <h2>Interactive Discount & Eligibility Calculator</h2>
+                        <p>Enter your promo code, cart subtotal, and category to calculate your exact savings before checkout.</p>
+                    </div>
+
+                    <form id="coupon-calculator-form" class="calculator-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="coupon-code-input">Promo Code</label>
+                                <input type="text" id="coupon-code-input" class="form-control" placeholder="e.g. SAVE10" required autocomplete="off">
+                                <span class="error-text" id="coupon-code-error" style="display: none;"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="coupon-subtotal-input">Cart Subtotal (₹)</label>
+                                <input type="number" id="coupon-subtotal-input" class="form-control" placeholder="e.g. 1500" min="0" step="1" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="coupon-category-select">Product Category</label>
+                                <select id="coupon-category-select" class="form-control">
+                                    <option value="All">All Categories</option>
+                                    <option value="Electronics">Electronics</option>
+                                    <option value="Fashion">Fashion</option>
+                                    <option value="Home">Home & Living</option>
+                                    <option value="Beauty">Beauty</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" id="calculate-coupon-btn" class="btn btn-primary">
+                                <i class="fas fa-tags"></i> Calculate Discount
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Result Container -->
+                    <div id="coupon-calculator-result" class="coupon-result" style="display: none;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>About Shoppio</h3>
+                    <p>Your one-stop destination for all your shopping needs. Quality products, great prices, and excellent service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shipping.html">Shipping Info</a></li>
+                        <li><a href="track-order.html">Track Order</a></li>
+                        <li><a href="returns.html">Returns Policy</a></li>
+                        <li><a href="coupons.html">Deals &amp; Coupons</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="products.html?category=electronics">Electronics</a></li>
+                        <li><a href="products.html?category=fashion">Fashion</a></li>
+                        <li><a href="products.html?category=home">Home &amp; Living</a></li>
+                        <li><a href="products.html?category=sports">Sports</a></li>
+                        <li><a href="products.html?category=beauty">Beauty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Shopping Street, NY 10001</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@shoppio.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shoppio. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-amex"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="src/js/utils/helpers.js"></script>
+    <script src="src/js/utils/coupon-helper.js"></script>
+    <script src="src/js/pages/coupons.page.js"></script>
+    <script src="src/js/app.js"></script>
+</body>
+</html>
